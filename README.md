@@ -1,31 +1,4 @@
-<style>
-  body {
-    background-image: url("background.png");
-    background-attachment: fixed;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-  .markdown-body, main, article {
-    background: transparent;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: none;
-    box-shadow: none;
-    padding: 2rem;
-  }
-  .markdown-body *, main *, article * {
-    color: #ffffff;
-    mix-blend-mode: difference;
-    filter: contrast(2.0) brightness(1.2);
-  }
-  pre, code {
-    background: transparent !important;
-    border: none !important;
-  }
-</style>
-
-<div align="center" style="margin: 3.5rem 0;">
+<div align="center">
 
 ```text
 ███████╗██╗ ██████╗ ███╗   ██╗ █████╗ ██╗         ██╗ ██╗     ███████╗███████╗██████╗  ██████╗ 
@@ -40,6 +13,8 @@
 
 </div>
 
+![SIGNAL // ZERO](https://res.cloudinary.com/dma4ltfxa/image/upload/v1796382092/background_d3py3w.png)
+
 ### Live Telemetry Replay: `WARP -> ORBIT -> LANDING -> EXTRACTION`
 ```text
 [FRAME 01 // LIGHT-SPEED WARP]
@@ -50,7 +25,7 @@
 [FRAME 02 // APPROACHING EXOPLANET & PULSAR]
           *     .        (  O  )  <-- Acheron-IV
     \  |  /           .     *        [PRESS L TO LAND]
-  --- (*) ---  <-- Pulsar
+   (*)   <-- Pulsar
     /  |  \     .     *       .      *
 
 [FRAME 03 // SURFACE EXTRACTION (ROVER + SIGNAL)]
@@ -64,14 +39,14 @@
 **SIGNAL // ZERO** is a 3D open-world interstellar space exploration and planetary extraction game built with **Godot 4 (.NET / C#)**.  
 Pilot your chosen starship across a procedural galaxy, warp at light speed past exotic celestial bodies, land on uncharted exoplanets, and deploy rovers and drones to recover lost black-box cores.
 
----
+
 
 ## Storyline
 You are a lone Deep-Space Recovery Specialist aboard a battered salvage vessel. A century ago, a corporate terraforming and research expedition—**Project Helios**—went dark across a cluster of unstable exoplanets. Your employer doesn't care about the crew; they want the black-box cores, exotic samples, and telemetry logs before the system's dying star triggers a radiation sweep.
 
 As you tune into faint distress beacons and explore the surface, the logs don't match the company's story. Project Helios didn't fail from an accident—they found something beneath the crust, and the "automated distress signals" you're hunting are actually warnings.
 
----
+
 
 ## Game Elements
 - **Ship Selection Home Menu:** Choose between multiple 3D starships (`low-poly_spaceship.glb`, `fighter_jet.glb`, `HeroN Spaceship.fbx`) before launching.
@@ -84,11 +59,11 @@ As you tune into faint distress beacons and explore the surface, the logs don't 
 - **First-Person & Vehicle Extraction:** Explore on foot in first-person, or open the vehicle sidebar (`E`) once landed to ride the **Mars Rover**, **Colony Rover**, or **Recon Drone**.
 - **Diegetic CRT Signal-Loss Shader:** Video feeds degrade with scanlines, horizontal jitter, chromatic aberration, and static noise as signal strength drops.
 
----
+
 
 ## Godot 4 + C# Implementation
 | File | Purpose |
-| :--- | :--- |
+| : | : |
 | `scenes/HomeMenu.tscn` / `scripts/HomeMenu.cs` | Startup menu for selecting your starship |
 | `scripts/GameSession.cs` | Stores selected ship and current planet across scenes |
 | `scripts/SpaceshipController.cs` | 3D space flight, Light-Speed Warp (`Shift`), camera toggle, and planet landing (`L`) |
@@ -101,7 +76,7 @@ As you tune into faint distress beacons and explore the surface, the logs don't 
 | `scripts/MissionHUD.cs` | Telemetry HUD, mission phases, and CRT shader updates |
 | `shaders/signal_crt.gdshader` | CRT scanlines, RGB split, and static interference shader |
 
----
+
 
 ## Controls & How to Run
 
