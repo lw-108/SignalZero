@@ -1,0 +1,56 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/HomeMenu.cs" id="1_hm"]
+
+[node name="HomeMenu" type="Control" node_paths=PackedStringArray("ShipSelector", "ShipInfoLabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hm")
+ShipSelector = NodePath("CenterContainer/VBoxContainer/ShipSelector")
+ShipInfoLabel = NodePath("CenterContainer/VBoxContainer/ShipInfoLabel")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.04, 0.08, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "SIGNAL // ZERO — INTERSTELLAR EXPLORER"
+horizontal_alignment = 1
+
+[node name="ShipInfoLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Selected: Magpie Scout"
+horizontal_alignment = 1
+
+[node name="ShipSelector" type="OptionButton" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(320, 40)
+layout_mode = 2
+
+[node name="LaunchButton" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(320, 48)
+layout_mode = 2
+text = "LAUNCH INTO SPACE"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/LaunchButton" to="." method="OnLaunchPressed"]
