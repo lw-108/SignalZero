@@ -7,9 +7,9 @@
 ╚════██║██║██║   ██║██║╚██╗██║██╔══██║██║      ██╔╝██╔╝        ███╔╝  ██╔══╝  ██╔══██╗██║   ██║
 ███████║██║╚██████╔╝██║ ╚████║██║  ██║███████╗██╔╝██╔╝        ███████╗███████╗██║  ██║╚██████╔╝
 ╚══════╝╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝╚═╝ ╚═╝         ╚══════╝╚══════╝╚═╝  ╚═╝ ╚═════╝ 
-                                                                                               
+```                                                                                             
           [ DEEP-SPACE SALVAGE  •  INTERSTELLAR EXPLORATION  •  GODOT 4 C# ]
-```
+
 
 </div>
 
@@ -25,7 +25,7 @@
 [FRAME 02 // APPROACHING EXOPLANET & PULSAR]
           *     .        (  O  )  <-- Acheron-IV
     \  |  /           .     *        [PRESS L TO LAND]
-   (*)   <-- Pulsar
+      (*)<-- Pulsar
     /  |  \     .     *       .      *
 
 [FRAME 03 // SURFACE EXTRACTION (ROVER + SIGNAL)]
